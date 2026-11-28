@@ -2,3 +2,38 @@ body{
     background-color:#f4f6f6;
     font-family:Arial, sans-serif;
 }
+p{
+    color:#333333;
+    line-height:1.5;
+}
+.intro{
+    font-size:1.15rem;
+    color:#1b365d;
+}
+#main-title{
+    color:#0f294a;
+}
+nav a{
+    color:#1b365d;
+    text-decoration:none;
+    font-weight:bold;
+}
+ul>li{
+    margin-bottom:6px;
+}
+a:hover{
+    color:#0077b6;
+    text-decoration:underline;
+}
+li:first-child{
+    color:#0f294a;
+}
+h1,h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    letter-spacing:0.5px;
+}
+.intro{
+    background-color: rgba(27, 54, 93, 0.08);
+    padding: 10px 14px;
+    border-left:4px solid #1b365d;
+}

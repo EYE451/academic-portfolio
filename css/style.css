@@ -100,6 +100,7 @@ ul>li{
 }
 .btn{
     background-color:#145374;
+    background-image:linear-gradient(135deg,#145374,#0d3a52);
     color:white;
     font-family:inherit;
     font-size:1rem;
@@ -111,6 +112,7 @@ ul>li{
 }
 .btn-secondary{
     background-color:#5a6b7d;
+    background-image: none;
 }
 section,
 aside{
@@ -119,7 +121,9 @@ aside{
 }
 aside{
     border-left:6px solid hsl(24,74%,55%);
+    background-image:radial-gradient(circle at top left, #fde6d4, white 70%);
 }
+
 .card{
 background-color:white;
 padding:1rem 1.5rem;
@@ -220,6 +224,7 @@ a[href^="tel"]::before{
 
  .btn:hover{
     background-color:#0e3c54;
+    background-image:none;
 
  }
  .btn-secondary:hover{
@@ -252,3 +257,55 @@ a[href^="tel"]::before{
  ul ul{
     list-style-type:square;
  }
+ header{
+    background-image:url("../images/pattern.png"),
+    linear-gradient(135deg,#145374,#0a2b3d);
+    color:white;
+ }
+ header h1{
+    color:white;
+    
+ }
+header.tagline{
+    color:rdba(255,255,255,0.85);
+}
+header nav a:link,
+header nav a:visited{
+    color:white;
+    border-color:rgba(255,255,255,0.6);
+}
+header nav a:hover{
+    background-color:hsl(255,255,255,0.15);
+
+}
+header .btn{
+    background-image:none;
+    background-color:hsl(24,74%,55%);
+        color:#1e2d3d;
+}
+#contact{
+    background-image:linear-gradient(
+        rgba(255,255,255,0.88),
+        rgba(255,255,255,0.88)
+    ),
+    url("../images/contact-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+footer {
+  background-color: #1e2d3d;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+dialog::backdrop {
+  background-color: rgba(10, 43, 61, 0.6);
+}
+
+.card img {
+  opacity: 0.85;
+}
+
+.card:hover img {
+  opacity: 1;
+}

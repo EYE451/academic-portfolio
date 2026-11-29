@@ -8,7 +8,7 @@
     <meta name="author" content="Eyerusalem Hailu">
 
     <title>Eyerusalem Hailu | portfolio</title>
-   
+   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -17,8 +17,8 @@
         <canvas id="logo" width="120">Eyerusalem Hailu logo</canvas>
     <h1 id="main-title"> Eyesrusalem Hailu</h1>
     <img src="images/profile.jpg" alt="profile of Eyerusalem Hailu" tittle="Eyerusalem Hailu" width="200" height="200">
-    <p class="intro">Software engneering student and aspiring web developer.</p>
-<button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire Me</button>
+    <p class="tagline">Software engneering student and aspiring web developer.</p>
+<button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()" >Hire Me</button>
 <dialog>
     <h2>Available for internships</h2>
     <p>i am available for sofware enginnering internships and web development projects.</p>
@@ -135,25 +135,25 @@ Learning Software Engineering During the Era of AI " allowfullscreen>
 <section id="projects">
     <h2>Projects</h2>
     <div class="grid-container">
-<article>
+<article class="card">
     <h3>My first portfolio</h3>
     <img src="images/first-portfolio.png" alt="Screenshot preview of first portfolio project" width="400" height="250">
     <p>My initial portfolio website built to practice semantic HTML structure and version control.</p>
     <p><a href="https://github.com/EYE451/portfolio" target="_blank">View Repository on GitHub</a></p>
 </article>
-<article>
+<article class="card">
     <h3>Simple Banking System</h3>
     <img src="images/project-bank.png" alt="Screenshot of simple banking system  interface" width="400" height="250">
     <p>A console-based banking application built in C++ featuring account management, balance checking, deposits, and withdrawal validations.</p>
     <p><a href="https://github.com/EYE451/Simple-Banking-System" target="_blank">View Repository on GitHub</a></p>
 </article>
-<article>
+<article class="card">
     <h3>Simple Calculator</h3>
     <img src="images/project-calculator.png" alt="Screenshot preview of simple calculator interface" width="400" height="250">
     <p>A console-based calculator application built in C++ that performs basic arithmetic operations with input validation and zero-division checks.</p>
     <p><a href="https://github.com/EYE451/simple-calculator" target="_blank">View Repository on GitHub</a></p>
 </article>
-<article>
+<article class="card">
 <h3>My First Program &amp; Programming Journey</h3>
 
     <p>My software engineering journey began in C++. The very first program I wrote was outputting basic console text using <code>std::cout &lt;&lt; "Hello, World!";</code>. As I built a stronger programming foundation, I progressed to mastering control flow statements, loops, and  arrays for data handling.</p>
@@ -454,8 +454,8 @@ int main() {
     <br>
 
     <p>
-        <button type="submit">send message</button>
-        <button type="reset">clear</button>
+        <button type="submit" class="btn">send message</button>
+        <button type="reset" class=" btn btn-secondary">clear</button>
     </p>
     </form>
 
